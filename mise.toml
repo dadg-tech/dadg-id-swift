@@ -1,0 +1,7 @@
+[tasks.check]
+description = "Run the local verification harness"
+run = "./scripts/check.sh"
+
+[tasks.test]
+description = "Run Swift package unit tests"
+run = "swift test"

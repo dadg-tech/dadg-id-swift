@@ -1,0 +1,8 @@
+pre-commit:
+  commands:
+    shellcheck:
+      glob: "*.sh"
+      run: shellcheck {staged_files}
+    workflow:
+      glob: ".github/workflows/*.yml"
+      run: actionlint {staged_files}
