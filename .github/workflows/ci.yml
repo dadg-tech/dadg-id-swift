@@ -8,7 +8,7 @@ on:
 
 jobs:
   test:
-    runs-on: macos-26
+    runs-on: ${{ vars.CHECKIN_CLOUD_CI == 'blacksmith' && 'blacksmith-6vcpu-macos-26' || 'macos-26' }}
     permissions:
       contents: read
     steps:
